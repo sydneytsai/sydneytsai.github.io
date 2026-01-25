@@ -136,6 +136,7 @@ button {
 }
 
 .link--icon {
+  display: inline-block;
   color: var(--clr-fg);
   font-size: 1.2rem;
 }
