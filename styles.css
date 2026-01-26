@@ -564,3 +564,43 @@ main {
   box-shadow: var(--shadow);
   transform: rotateY(180deg);
 }
+
+.center-btn {
+  display: flex;
+  justify-content: center;
+  margin-top: 1.5rem;
+}
+
+.back-btn {
+  position: fixed;
+  top: 1.25rem;
+  left: 1.25rem;
+
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+
+  padding: 0.5rem 0.9rem;
+  border-radius: 999px;
+
+  font-size: 0.9rem;
+  font-weight: 500;
+  text-decoration: none;
+
+  color: #fff;
+  background: var(--clr-primary);
+  border: 2px solid var(--clr-primary);
+
+  transition: transform 0.15s ease, background 0.15s ease;
+  z-index: 1000;
+}
+
+.back-btn:hover {
+  transform: translateX(-2px);
+  background: transparent;
+  color: var(--clr-primary);
+}
+
+.back-btn i {
+  font-size: 0.85rem;
+}
