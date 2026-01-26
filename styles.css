@@ -220,8 +220,8 @@ button {
   width: 95%;
   margin: 0 auto;
   justify-content: center;
+  padding-top: 2rem; /* adds buffer at the top */
 }
-
 
 main {
   max-width: 1100px;
