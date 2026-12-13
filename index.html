@@ -14,6 +14,7 @@
 </head>
 
 <body class="light" id="top">
+  <div class="progress" aria-hidden="true"></div>
   <header class="header center">
 
     <h3>
@@ -26,6 +27,9 @@
         </li>
         <li class="nav__list-item">
           <a class="link link--nav" href="#skills">Skills</a>
+        </li>
+        <li class="nav__list-item">
+          <a class="link link--nav" href="resume.html">Resume</a>
         </li>
         <li class="nav__list-item">
           <a class="link link--nav" href="#contact">Contact</a>
@@ -44,16 +48,27 @@
 
   <main>
     <div class="about center">
+      <svg class="flight" viewBox="0 0 1000 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <path id="route" d="M0,270 C260,270 300,50 520,100 S850,210 1000,30" />
+        <g id="plane">
+          <circle class="ping" r="6" />
+          <line x1="0" y1="-7" x2="0" y2="-13" /><circle cx="0" cy="-14" r="1.6" />
+          <rect class="panel" x="-27" y="-4" width="17" height="8" rx="1" /><rect class="panel" x="10" y="-4" width="17" height="8" rx="1" />
+          <line x1="-10" y1="0" x2="10" y2="0" />
+          <rect class="body" x="-7" y="-6" width="14" height="12" rx="2" />
+        </g>
+      </svg>
       <h1 class="about__name">Hi, I'm Sydney Tsai</h1>
-      <h2 class="about__role">Software Engineer at Collins Aerospace</h2>
+      <h2 class="about__role">Software Engineer at Northrop Grumman</h2>
       <p class="about__desc">
-        I am a Software Engineer at Collins Aerospace working on flight simulation and training systems. My work focuses
-        on developing high-fidelity, mission-critical software that supports pilot training and simulation-based
-        solutions. With a background in Electrical Engineering and Computer Science from UC Berkeley, I enjoy solving
+        I am a Software Engineer at Northrop Grumman, building software for the space sector. Before that, I developed flight simulation and training systems at Collins Aerospace, where I worked on high-fidelity, mission-critical software that supports pilot training. With a background in Electrical Engineering and Computer Science from UC Berkeley, I enjoy solving
         complex problems at the intersection of software, systems, and real-world impact. I’m driven by the challenge of
         building reliable, scalable technology that enhances safety, learning, and performance in aerospace
-        applications.
+        and space applications.
       </p>
+      <ul class="chips">
+        <li>Flight and Simulation Software</li><li>Space Software</li><li>UC Berkeley EECS '24</li>
+      </ul>
       <div class="about__contact center">
         <a href="resume.html">
           <span class="btn btn--outline">Resume</span>
@@ -188,7 +203,7 @@
   </main>
 
   <footer class="footer">
-    <a href="/" class="link footer__link">
+    <a href="#top" class="link footer__link">
       Created By Sydney Tsai
     </a>
   </footer>

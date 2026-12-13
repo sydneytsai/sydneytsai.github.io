@@ -14,14 +14,24 @@
 </head>
 
 <body class="light" id="top">
-  <a href="/" class="back-btn" aria-label="Return to main page">
+  <div class="progress" aria-hidden="true"></div>
+  <a href="index.html" class="back-btn" aria-label="Return to main page">
     <span>Back</span>
   </a>
-  <h2 class="resume__title">Resume</h2>
-</body>
-
+  <button type="button" aria-label="toggle theme" class="btn btn--icon theme-fab"><i id="btn-theme" class="fas fa-moon"></i></button>
+  <div class="rv-layout">
+  <aside class="rv-side">
+    <p class="rv-side__kicker">Resume</p>
+    <h1 class="rv-side__name">Sydney Tsai</h1>
+    <p class="rv-side__role">Software Engineer, Northrop Grumman</p>
+    <p class="rv-side__bio">Space-sector software. Previously flight simulation at Collins Aerospace. UC Berkeley EECS.</p>
+    <nav class="rv-nav" aria-label="Resume sections">
+      <a href="#education">Education</a><a href="#current">Current role</a><a href="#experience">Experience</a><a href="#leadership">Leadership</a><a href="#coursework">Coursework</a>
+    </nav>
+    <a class="btn btn--outline rv-side__cta" href="https://docs.google.com/document/d/1fwF6m-DpZ4yYc-03ERTWZoXc1OGv05d1kT7tVEYLSbc/edit?usp=sharing">View PDF</a>
+  </aside>
 <main>
-  <section id="category" class="section category">
+  <section id="education" class="section category">
     <h2 class="section__title">Education</h2>
     <h4 class="experience__title">University of California, Berkeley | 2021 - 2024</h4>
     <h6 class="subheader__title">Bachelor of Science in Electrical Engineering and Computer Science (EECS)</h6>
@@ -36,17 +46,26 @@
     </div>
   </section>
 
-  <section id="category" class="section category">
+  <section id="current" class="section category">
     <h2 class="section__title">Current Experience</h2>
-    <h4 class="experience__title">Collins Aerospace | August 2024 - Present</h4>
+    <h4 class="experience__title">Northrop Grumman | September 2026 - Present</h4>
     <h6 class="subheader__title">Software Engineer</h6>
     <ul class="experience__list" style="list-style-type:square">
-      <li>Developing and building flight simulators and training systems</li>
+      <li>Developing software for space-sector systems</li>
     </ul>
   </section>
 
-  <section id="category" class="section category">
+  <section id="experience" class="section category">
     <h2 class="section__title">Highlighted Projects and Past Experience</h2>
+
+    <h4 class="experience__title">Collins Aerospace | August 2024 - September 2026</h4>
+    <h6 class="subheader__title">Software Engineer</h6>
+    <ul class="experience__list" style="list-style-type:square">
+      <li>Developed high-fidelity flight simulators and pilot training systems for aircraft platforms, 
+        enabling realistic system behavior and data-driven interaction within training environments.</li>
+      <li>Deployed and integrated simulator devices at customer sites, collaborating cross-functionally 
+        to ensure successful hardware/software integration and system validation.</li>
+    </ul>
 
     <h4 class="experience__title">Epirus, Inc. | June 2023 - August 2023</h4>
     <h6 class="subheader__title">Test Software Engineer Intern</h6>
@@ -106,20 +125,9 @@
         experiences, and build meaningful relationships.</li>
     </ul>
 
-    <h4 class="experience__title">Thaddeus Resource Center | June 2022 - September 2022</h4>
-    <h6 class="subheader__title">Software Development Intern</h6>
-    <ul class="experience__list" style="list-style-type:square">
-      <li>Innovated a powerful case management app using React Native, tailored to optimize the utilization of diverse
-        resources offered by the Thaddeus Resource Center.</li>
-      <li>Leveraged React Native's capabilities to ensure cross-platform compatibility, providing a consistent
-        experience for users across different devices.</li>
-      <li>Integrated intuitive features that enable efficient appointment scheduling, resource tracking, and
-        personalized recommendations, enhancing user engagement.</li>
-    </ul>
-
   </section>
 
-  <section id="category" class="section category">
+  <section id="leadership" class="section category">
     <h2 class="section__title">Leadership and Extracurricular Experience</h2>
 
     <h4 class="experience__title">Engineering Student Council | September 2021 - May 2024</h4>
@@ -249,3 +257,7 @@
   </footer>
 
 </main>
+</div>
+<script src="./script.js"></script>
+</body>
+</html>
